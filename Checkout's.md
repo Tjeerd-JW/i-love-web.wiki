@@ -1,4 +1,4 @@
-# Cheackout's
+# Checkout's
 
 ## 10-11-2025
 Dingen die ik heb geleerd?
