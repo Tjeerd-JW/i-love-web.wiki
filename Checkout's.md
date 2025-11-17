@@ -25,6 +25,7 @@ Zo snel mogelijk er zijn al een aantal verwerkt.
 ## 17-11-2025
 Basisregels leesbare tekst:
 genoeg line height 1.4.
-font size 1rem
+font size 1.4em
+@font-face om font family te importren in css file
 
 Ik ga hoe lezen we toepassen door genoeg ruimte tussen de zinnen de stoppen en een duidelijke font te kiezen.
