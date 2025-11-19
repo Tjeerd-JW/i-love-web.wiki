@@ -29,4 +29,17 @@ font size 1.4em
 @font-face om font family te importren in css file
 font stack om fallback te geven aan te font families
 
+## 19-11-2025
+Waarom heeft elk input een label nodig?
+- Maakt het makkelijker om te klikken
+Wat doe je met de attributen type autocomplete inputmode en enterkeyhint?
+- gebruiken om input modes makkelijker te maken zoals cijfer inpute op range.
+Wat doen fieldsets en legens in een formulier?
+- groeperen van input elementen
+Wat doen required, maxlength, min max en step
+- maakt vlakken verplicht, geeft max lengte, minimale en maximale hoogte cijfers, en de stappen waar in dat gebeurt.
+Welke input pseudo-classes ken je nog niet?
+- ken ze allemaal
+
+
 Ik ga hoe lezen we toepassen door genoeg ruimte tussen de zinnen de stoppen en een duidelijke font te kiezen.
