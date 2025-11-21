@@ -41,5 +41,15 @@ Wat doen required, maxlength, min max en step
 Welke input pseudo-classes ken je nog niet?
 - ken ze allemaal
 
-
 Ik ga hoe lezen we toepassen door genoeg ruimte tussen de zinnen de stoppen en een duidelijke font te kiezen.
+
+## 21-11-2025
+
+Maak je genoeg gebruik van de gedeelde stylesheet?
+- Zeker voor alle kleurtjes en radiusen en form styling
+Benoem 2 voorbeelden hoe je gebruik maakt van de cascade
+- elke pagina is begint vanuit 1 main en ik nest steeds verder voor overzicht
+Schrijf 3 custom properties op de je heb gebruikt in je eigen stylesheet vanuit de gedeelde
+- de .slide-box en de nav kleuren en de knoppen op me website
+Heb je door de review verbeterpunten gevonden voor de geelde stylesheet
+- Misschien we moeten nog overleggen of we de &:user-valid op alle form elementen willen hebben
