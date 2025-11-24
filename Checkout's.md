@@ -53,3 +53,17 @@ Schrijf 3 custom properties op de je heb gebruikt in je eigen stylesheet vanuit 
 - de .slide-box en de nav kleuren en de knoppen op me website
 Heb je door de review verbeterpunten gevonden voor de geelde stylesheet
 - Misschien we moeten nog overleggen of we de &:user-valid op alle form elementen willen hebben
+
+## 24-11-2025
+
+[common region uitleg](https://lawsofux.com/law-of-common-region/)
+[proximity uitleg](https://lawsofux.com/law-of-proximity/)
+[similarity uitleg](https://lawsofux.com/law-of-similarity/)
+[issue over deze onderwerpen in snappthis](https://github.com/Tjeerd-JW/look-and-feel-corporate-identity/issues/10)
+
+- Noem 2 dingen waar je nog wil leren
+1. Goed weten wanneer er een region nodig is en wanneer proximity goed genoeg en duidelijk de gebruiker
+2. Alle concepten van gestalt uit mijn hoofd leren [link](https://labelvier.nl/blog/ontwerpprincipes-in-de-praktijk-de-gestalt-principes/)
+
+- Geef een compliment aan iemand
+Thomas ik vind het heel goed dat je opnieuwe ben begonnen aan snappthis om het nog beter te maken
