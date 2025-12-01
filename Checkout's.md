@@ -67,3 +67,14 @@ Heb je door de review verbeterpunten gevonden voor de geelde stylesheet
 
 - Geef een compliment aan iemand
 Thomas ik vind het heel goed dat je opnieuwe ben begonnen aan snappthis om het nog beter te maken
+
+## 1-12-2025
+
+- Bedenk drie leervragen op basis van de stof van vandaag (waar wil je de komende tijd aan werken?)
+1. Hoe zorg je ervoor dat elk interactief element feedforward heeft?
+2. Hoe maak je interactieve elementen in HTML, CSS & JS?
+3. Hoe maak je effectieve feedback op user interactie?
+
+- Welke JS begrippen uit de vragenlijst ken je nog niet en ga je oefenen?
+UI events en callbacks
+
