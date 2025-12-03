@@ -78,3 +78,10 @@ Thomas ik vind het heel goed dat je opnieuwe ben begonnen aan snappthis om het n
 - Welke JS begrippen uit de vragenlijst ken je nog niet en ga je oefenen?
 UI events en callbacks
 
+## 3-12-2025
+
+- Ben bezig met de filters slide op de snappmap maken met js en css
+
+- Welke les ben je mee bezig in JS fundamentals?
+ben momenteel bij arrays 1
+
