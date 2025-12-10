@@ -85,3 +85,18 @@ UI events en callbacks
 - Welke les ben je mee bezig in JS fundamentals?
 ben momenteel bij arrays 1
 
+## 10-12-2025
+
+-Schrijf iet wat je hiervoor nog niet wist over HTML, CSS en JS, link naar bronnen
+HTML:
+CSS: 
+JS:  const elementRectangle = navigationLink.getBoundingClientRect(), bron: Sanne
+
+-Wat ga je voor vrijdag nog toevoegen aan je project?
+Een werkend fomrulier op de snapmap pagina
+
+-Wat is je favoriete browser en waarom? welke ga je vaker gebruiken na vandaag?
+Firefox want het is geen chromium browser, firefox met de beta features.
+
+-Waarom denk je dat het voor eindgebruikers goed is dat er meerdere browsers zijn?
+Zodat er competitie is voor wie de beste brwoser kan maken en er sneller nieuwere dingen worden gemaakt.
