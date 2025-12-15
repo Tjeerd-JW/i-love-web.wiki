@@ -110,3 +110,16 @@ Ik vind dat ik duidelijke instructies gaf zonder precies te zeggen wat er gedaan
 -Hoe ging de 2de user test zijn daar nog verbeterpunten uit gekomen?
 Mijn verbetering na de eerste user test was direct duidelijk maar voor de rest kreeg ik hetzelfde feedback als mijn eerste user test over de post interacties.
 
+## 15 -12-2025
+
+-Stel jezelf 3 studievragen over navigeren en label
+1. Wat is een straatbord?
+2. Wat is wegwijsord?
+3. Wat zorgt voor een goede label?
+
+1. Iets wat aangeeft waar je nu bent op een pagina
+2. Iets wat aangeeft waar je heen kan
+3. Duidelijke naamgeving en korte naamgeving zonder technische troep
+
+- Wat heb je geleerd van de opdracht user test bespreken?
+Dat er op mijn filter pagina nog focus styling ontrbreekt en niet helemaal lekker door heen te tabben is
