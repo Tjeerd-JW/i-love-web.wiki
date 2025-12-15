@@ -100,3 +100,13 @@ Firefox want het is geen chromium browser, firefox met de beta features.
 
 -Waarom denk je dat het voor eindgebruikers goed is dat er meerdere browsers zijn?
 Zodat er competitie is voor wie de beste brwoser kan maken en er sneller nieuwere dingen worden gemaakt.
+
+## 12-12-2025
+
+-Hoe ging het testen met een testpersoon?
+Het ging wel goed maar ik vond het wel lastig om de eerste keer geen vragen te beantwoorden die hij stelden.
+-Wat ging er goed bij de user test en wat zou je de volgende keer beter doen?
+Ik vind dat ik duidelijke instructies gaf zonder precies te zeggen wat er gedaan moest worden. Voor de volgende keer zou ik wel nog meer notities maken.
+-Hoe ging de 2de user test zijn daar nog verbeterpunten uit gekomen?
+Mijn verbetering na de eerste user test was direct duidelijk maar voor de rest kreeg ik hetzelfde feedback als mijn eerste user test over de post interacties.
+
