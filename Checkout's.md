@@ -123,3 +123,10 @@ Mijn verbetering na de eerste user test was direct duidelijk maar voor de rest k
 
 - Wat heb je geleerd van de opdracht user test bespreken?
 Dat er op mijn filter pagina nog focus styling ontrbreekt en niet helemaal lekker door heen te tabben is
+
+## 05-01-2026
+
+- Wat zijn je goede voornemens?
+Ik wil betere en mooiere css aniamties maken.
+
+- 
