@@ -129,4 +129,16 @@ Dat er op mijn filter pagina nog focus styling ontrbreekt en niet helemaal lekke
 - Wat zijn je goede voornemens?
 Ik wil betere en mooiere css aniamties maken.
 
-- 
+## 09-01-2026
+
+- Heb je je projectboard al bijgewerkt?
+
+Ja ik ben al begonnen met het bijwerken van het project board
+
+- Heb je door de code/design review bij een andere groep verbeterpunten gevonden voor jouw eigen stylesheet?
+
+Ja ik ga echt eerst focussen op de single column layout voordat ik al een begin ga maken aan de 2 column layout.
+
+- welke css tip uit de video ga je toepassen in project? 
+
+De responsive images en misschien ook nog experimenteren met de viewport
