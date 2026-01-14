@@ -142,3 +142,23 @@ Ja ik ga echt eerst focussen op de single column layout voordat ik al een begin 
 - welke css tip uit de video ga je toepassen in project? 
 
 De responsive images en misschien ook nog experimenteren met de viewport
+
+## 14-1-2026
+
+-Beschrijf 3 nieuwe css properties die je nog niet kende
+
+1. Cube-bezier voor een path maken voor een arc animatie
+
+2. offset path voor animeren met svg
+
+3. 
+
+-Beschrijf 2 Disney animatie principe die je nog niet helemaal begrijpt? welke vragen heb je hierover?
+
+1. Arc, dan meer specefiek de CSS logieka die er achter zit hoe ik dat lekker werkende kan maken, ik heb niet echt specifiek een vraag ik moet er gewoon nog meer mee oefenen.
+
+2. Staging, wat zijn de belangrijkste elementen voor een effectieve staging?
+
+-Beschrijf 1 animatie principe dat je gaat toe voegen aan je persoonlijke website?
+
+De arc principe ik heb hier al een beetje aangewerkt maar ik wil graag echt iets moois en nuttigs meemaken.
