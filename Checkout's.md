@@ -162,3 +162,13 @@ De responsive images en misschien ook nog experimenteren met de viewport
 -Beschrijf 1 animatie principe dat je gaat toe voegen aan je persoonlijke website?
 
 De arc principe ik heb hier al een beetje aangewerkt maar ik wil graag echt iets moois en nuttigs meemaken.
+
+## 16-1-2026
+
+- Welke lessen uit sprint 5 user test heb je meegenomen?
+ Ik heb meer mond gehouden en weinig inhoudelijk gezegd over wat er moest gebeuren/
+
+-Ik ga de hover animatie duidelijker maken
+
+- ik loop nog op schema
+
