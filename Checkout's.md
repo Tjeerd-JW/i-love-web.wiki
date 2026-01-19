@@ -172,3 +172,14 @@ De arc principe ik heb hier al een beetje aangewerkt maar ik wil graag echt iets
 
 - ik loop nog op schema
 
+## 19-1-2026
+
+- Met welke code conventie heb je nog moeite?
+Altijd de juiste benaming geven.
+
+-Welke code vond jij tijdens de code review prettig om te lezen?
+Gijs zijn code was netjes en overzichtelijk.
+
+- Hoeveel tijd zou je tijdens een sprint moeten plannen voor alleen refactoren?
+Voor mij niet super lang want ik vind mijn code al best overzichtelijk en leesbaar dus ik denk een uurtje.
+
