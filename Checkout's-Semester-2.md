@@ -36,3 +36,15 @@ in deroute staat de bestandsnaam
 nee, ja.
 * wat doet json parse?
 Maakt van een string een json zodat je hem kan gebruiken
+
+#11-2-2026
+* Wat is een query paramater?
+Details over wat je precies uit de api wil hebben
+* op wat voor soort data kun je for loops gebruiken?
+arrays
+* Welke liquid tags ken je inmiddels?
+assign, for, if
+* Wat versta jij onder url design en nette urls?
+net is geen directx tekst er in
+* wat vind je lelijke urls?
+directx tags ering waardoor het niet super leesbaar is
