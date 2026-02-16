@@ -37,7 +37,7 @@ nee, ja.
 * wat doet json parse?
 Maakt van een string een json zodat je hem kan gebruiken
 
-#11-2-2026
+# 11-2-2026
 * Wat is een query paramater?
 Details over wat je precies uit de api wil hebben
 * op wat voor soort data kun je for loops gebruiken?
@@ -48,3 +48,33 @@ assign, for, if
 net is geen directx tekst er in
 * wat vind je lelijke urls?
 directx tags ering waardoor het niet super leesbaar is
+
+
+# 16-2-2026
+
+*Leg je tekening over HTTP en hoe de browser in jouw project communiceert.
+<img width="3060" height="4080" alt="afbeelding" src="https://github.com/user-attachments/assets/21407c0d-882d-4e17-9bd3-547da4c8d475" />
+De pc doet een request aan de server, de server doet een request aan directus directus reageert op de server en de server stuurt html naar de pc.
+*`app.get('/person/:id', async function (request, response) {
+  const personDetailResponse = await fetch('https://fdnd.directus.app/items/person/' + request.params.id)
+  const personDetailResponseJSON = await personDetailResponse.json()
+  response.render('person.liquid', { person: personDetailResponseJSON.data})
+})
+`
+hier vraag ik een specefiek persoon op uit de database en render zijn content in op een pagina.
+*`app.post('/comments', async function (request, response) {
+  await fetch('https://fdnd.directus.app/items/messages', {
+    method: 'POST',
+    body: JSON.stringify({
+      for: 'Team Delight',
+      text: request.body.comments,
+      from: request.body.from
+    }),
+    headers: {
+      'Content-Type': 'application/json;charset=UTF-8'
+    }
+  })
+  response.redirect(303, '/comments')
+})`
+
+Hij kijkt naar de gegevens uit de form en zet die naar de database door.
