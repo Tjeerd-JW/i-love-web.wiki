@@ -78,3 +78,50 @@ hier vraag ik een specefiek persoon op uit de database en render zijn content in
 })`
 
 Hij kijkt naar de gegevens uit de form en zet die naar de database door.
+
+# 4-3-2026
+
+* Leg de termen voor de javascript object notation in je eigen woorden uit
+1. object
+> Ding met dingen erin
+2. array 
+> lijst dingen
+3. key
+> Gebruik om object te kunnen navigeren
+4. Value
+> waarde van een int, string, boolean
+5. string
+> stukje tekst
+6. number
+> nummer int
+7. boolean
+> waar of niet waar
+8. null
+> isn niks maar niet undefined
+
+* Screenshot  de json van jouw project en schrijf hier de termen bij iemand anders verbeterd met rode pen
+<img width="1906" height="444" alt="afbeelding" src="https://github.com/user-attachments/assets/17c25c61-aa8e-4198-84a1-240ccd84b56d" />
+
+
+
+leg deze abstracte termen uit
+1. nested
+> data in data
+2. schema
+3. parse
+verander naar json
+4. serialize
+verander naar string
+5. encode
+zelfde als serialize
+6. decode
+zelfde als parse
+7. payload
+data die je mee stuurt met een request of response
+8. api
+application programming interface
+9.request
+vraag aan de api
+10. response
+antwoord api
+
