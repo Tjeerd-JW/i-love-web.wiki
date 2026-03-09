@@ -125,3 +125,17 @@ vraag aan de api
 10. response
 antwoord api
 
+# 9-3-2026
+
+* Waar leg jij de grens qua nette url's ontwerpen?
+> Id's mogen zolang het alleen nummers zijn en niet te lang
+* Wat heeft het driestappenplan te maken met server side rendereing
+> Stappen zijn soort gelijk aan de renderen
+* Welke van de drie manieren van routes aanmaken heb je al gebruikt?
+> met parameters
+* Wat zou je in jouw project nog anders dan html als response kunnen geven
+> Afbeeldingen, json
+* Wat moet een goede 404 pagina volgens jou bevatten?
+> groot 404 en knop om terug te gaan naar vorige pagina of home pagina
+* Welke bron ga je raadplegen om meer over regular expresiion te leren?
+> stack overflow en de docs
