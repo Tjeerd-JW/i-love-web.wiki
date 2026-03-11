@@ -139,3 +139,20 @@ antwoord api
 > groot 404 en knop om terug te gaan naar vorige pagina of home pagina
 * Welke bron ga je raadplegen om meer over regular expresiion te leren?
 > stack overflow en de docs
+
+11-3-2026
+* Welke notatie gebruik jij in je project om data te halen uit directus?
+Json notatie array, array notatie? neem een voorbeeld over uit je code en probeer de notatie in je eigen woorden uit te leggen.
+ik gebruik array notatie voor de filters
+```   
+const candidateParams = new URLSearchParams( {
+      'filter[title]': request.params.name
+   })
+   const candidateResponse = await fetch(apiURL + 'nominations?' + candidateParams)
+   const candidateResponseJSON = await candidateResponse.json()
+```
+hier haal ik specefieke data van 1 persoon op om te weergeven op de pagina
+* Hoeveel expirimenten met de query parameter in directus heb je kunnen maken?
+> alle directus filters
+* Hoeveel van de 51 liquid filters heb je gebruikt ?
+> date, uppercase, escape en nog wat anderen.
