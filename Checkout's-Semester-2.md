@@ -156,3 +156,12 @@ hier haal ik specefieke data van 1 persoon op om te weergeven op de pagina
 > alle directus filters
 * Hoeveel van de 51 liquid filters heb je gebruikt ?
 > date, uppercase, escape en nog wat anderen.
+
+# 16-3-2026
+
+* hoe lang deed je vandaag over een low fi schets maken van de post inter actie?
+ongeveer ~20min
+* hoe lang ga je doen over de wireflow
+ook weer 20 minutjes
+* hoe lang over bouwen html
+geen idee nog
