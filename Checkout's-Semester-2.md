@@ -165,3 +165,12 @@ ongeveer ~20min
 ook weer 20 minutjes
 * hoe lang over bouwen html
 geen idee nog
+
+# 23-3-2026
+
+*Welke enhancement strats zijn er en welke heb je al gebruikt?
+> @supports, JS fallback, cascade, html elements, polyfill. ik heb tot nu toe alleen @support gebruikt
+*welk ui componont ga je woensdag besprken en welke volgende week?
+> de slider en daarna carousel 
+* onderzoek uit je project drie css technieken waar je over twijfelt
+>
