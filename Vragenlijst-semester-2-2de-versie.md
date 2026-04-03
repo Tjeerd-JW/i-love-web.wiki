@@ -72,3 +72,5 @@ voor de comments op [adconnect](https://github.com/Tjeerd-JW/the-web-is-for-ever
 
 * Ik weet wat Progressive Enhancement betekent, en ken minimaal vijf strategieën om dat toe te passen in mijn HTML, CSS en JS, waaronder feature detection 
 Ik heb de [deeltaak](https://github.com/Tjeerd-JW/progressive-enhancement) al gedeeltelijkk gemaakt en al verschillende stategien toegepast maar nog niet allemaal. 🤓
+
+
