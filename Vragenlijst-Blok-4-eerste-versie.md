@@ -48,3 +48,5 @@
 > Niet toegepast in mijn project
 * Ik weet hoe ik verschillende vormen van feature detection in kan zetten in HTML, in CSS en in client-side JS 😓
 > Alleen gebruikt in de deeltaak
+
+45/75
