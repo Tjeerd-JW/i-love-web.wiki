@@ -74,3 +74,5 @@ voor de comments op [adconnect](https://github.com/Tjeerd-JW/the-web-is-for-ever
 Ik heb de [deeltaak](https://github.com/Tjeerd-JW/progressive-enhancement) al gedeeltelijkk gemaakt en al verschillende stategien toegepast maar nog niet allemaal. 🤓
 
 65/75
+
+Ik heb voortgang gemaakt met kennis over javascript en liquid wel wil ik nog meer leren over hoe ik mijn websites nog beter proggresively enhancet maak. 
