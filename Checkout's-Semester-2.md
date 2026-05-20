@@ -174,3 +174,10 @@ geen idee nog
 > de slider en daarna carousel 
 * onderzoek uit je project drie css technieken waar je over twijfelt
 >
+
+# 20-05-2026
+
+*View transition
+> Maakt 2 screenshots en laat ze in elkaar overlopen
+*scroll driven animation
+> Gebruikt de scrollbar of view om de procent te berekenen van de keyframe
