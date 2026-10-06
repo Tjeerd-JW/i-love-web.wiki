@@ -65,5 +65,6 @@
 33. Ik kan een project live zetten via een hostingdienst (zoals Netlify) en begrijp de basis van DNS.
 > 😅 [Squadpage](https://flourishing-creponne-006d78.netlify.app/) live gezet
 
+47 punten
 
 🍰🤓😅🫣
